@@ -1,0 +1,4 @@
+1) Open site https://secondnumber.io/ and register an account
+2) Top up balance using supported methods: Alipay, Bank Cards, Crypto
+3) Choose country and rental period you want to get
+4) Your number will appear in your dashboard, click on incoming SMS - there will be all your SMS codes
